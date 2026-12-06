@@ -1,7 +1,7 @@
 """Separate, provisional folded-phone organizer; never overwrites production.
 
 Blender 5.1: blender -b --factory-startup --python models/build_phone_organizer.py
-Optional dimensions follow Blender's -- separator, e.g. -- --phone-length 122
+Optional dimensions follow Blender's -- separator, e.g. -- --phone-length 124
 --phone-height 88 --phone-depth 19. Coordinates and STL exports are millimeters.
 The defaults are an ESTIMATED CASE ENVELOPE, not verified case measurements.
 """
@@ -28,7 +28,7 @@ BACK_THICKNESS = production.BACK_THICKNESS
 
 def options():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--phone-length", type=float, default=122.0)
+    parser.add_argument("--phone-length", type=float, default=124.0)
     parser.add_argument("--phone-height", type=float, default=88.0)
     parser.add_argument("--phone-depth", type=float, default=19.0)
     parser.add_argument("--confirmed-case", action="store_true",

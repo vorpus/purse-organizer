@@ -14,10 +14,11 @@ Navy Blue case listing does not publish its fitted outside dimensions.
 Retailer dimensions around 184 x 155 x 18.2 mm are packaging dimensions and
 are not used here.
 
-The initial model uses an **unverified 122 x 88 x 19 mm case envelope** with
-rounded reference corners. This is a design allowance for a preview, not an
-Apple specification or a confirmed fit. Measure the closed phone with the case
-installed before treating the STL as final. The parameters can then be updated.
+The user measured the long edge at approximately 123 mm and requested a
+124 mm allowance. The current envelope is **124 x 88 x 19 mm**, with rounded
+reference corners and the existing 0.6 mm clearance on each side. Height and
+depth remain unverified estimates. The divider moves 2 mm right from the
+initial version. This is not an Apple specification or a confirmed full fit.
 At 1.5 mm from the backing datum, the assumed phone reaches Z20.5, slightly
 beyond the unchanged 20 mm side rails; bag closure remains unverified.
 
@@ -44,18 +45,19 @@ CAD; the leather background and navy phone envelope are display references.
 ## Validation
 
 - One connected, watertight printable body; STL re-import verified.
-- Overall 180 x 98.4734 x 20 mm; solid volume 21,330.50 mm³.
+- Overall 180 x 98.4734 x 20 mm.
 - Perimeter vertices and triangulated faces exactly match the proven model.
   Original production builder, Blend, and STL hashes remain unchanged.
 - Divider is 2 mm thick, with taper Y16.4734 to Y38.4734. Frame top is
   Y48.4734, giving the requested 10 mm gap.
 - The estimated rounded phone proxy clears the model and can move forward
   or upward by 100 mm without collision. This does not establish real case fit.
-- Cura: 0.2 mm layers, 3 walls, 4 top/bottom layers, 10% cubic, PLA 200/60°C:
+- Initial 122 mm version Cura reference (not re-sliced for this width change):
+  0.2 mm layers, 3 walls, 4 top/bottom layers, 10% cubic, PLA 200/60°C:
   2 h 18 min 20 s, approximately 26.8 g. An everywhere-support diagnostic at
   45° generated zero support paths. Export a fresh printer-specific slice.
 
-To update the case envelope, append `-- --phone-length 122 --phone-height 88
+To update the case envelope, append `-- --phone-length 124 --phone-height 88
 --phone-depth 19` to the build command, replacing the values with measured
 dimensions. Use `--confirmed-case` only after physical measurement. Recheck
 clearance and render after changing dimensions.
