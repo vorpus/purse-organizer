@@ -53,3 +53,14 @@ source collections. It verifies the exported STL by re-importing it. The second
 command renders previews from the actual CAD into `docs/production-*.png`.
 Read [production notes](docs/PRODUCTION.md) for the thumb scoop, item access,
 and slicer settings.
+
+## Build the iPhone Duo variant
+
+```powershell
+& 'C:/Program Files/Blender Foundation/Blender 5.1/blender.exe' -b --factory-startup --python-exit-code 1 --python models/build_phone_organizer.py
+& 'C:/Program Files/Blender Foundation/Blender 5.1/blender.exe' -b --factory-startup -t 6 --python-exit-code 1 --python models/render_phone_organizer.py
+```
+
+Creates separate `models/rimowa-phone-organizer.blend` and `.stl` files and
+`docs/phone-angle.png` / `docs/phone-loaded.png`. Case dimensions are provisional;
+see [phone variant notes](docs/PHONE-ORGANIZER.md) before printing.

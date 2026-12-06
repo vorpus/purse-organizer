@@ -80,3 +80,10 @@ Keep the tray floor at full thickness all the way into the backing, without
 the rear underside taper. The user rejected added side roots, landing pads,
 and gussets; remove them. Preserve the open rear and center thumb gap;
 recheck battery clearance and support access.
+
+The user confirmed the resulting production model printed excellently. Preserve
+it as the proven layout. Create a separate phone variant with identical side
+rails, a folded iPhone Duo in its Navy Blue Apple case sideways on the left,
+and an empty right bay. Raise the straight divider while preserving its taper,
+ending at the backing 10 mm below the top. Case outside dimensions remain
+unverified; use an explicitly provisional envelope until measured.

@@ -2,6 +2,12 @@
 
 ## Current continuation
 
+The user has now confirmed that the final production model works and printed
+excellently. Preserve it. A separate iPhone Duo variant has been built with
+the same side rails, a phone compartment on the left, empty right compartment,
+and a taller divider whose taper ends 10 mm below the top. Case dimensions
+are provisional; see [phone variant notes](PHONE-ORGANIZER.md).
+
 The user confirmed a good fit from the shared-base V2 print. Latest revision:
 perfume has an open back with rounded corners, a lowered front rim, and a
 25 mm central opening through the floor. Both lower compartments have no
